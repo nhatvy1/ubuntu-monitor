@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Activity Monitor
+Comment=Start the activity monitor in the system tray
+Exec=activity-monitor
+Icon=activity-monitor
+Terminal=false
+X-GNOME-Autostart-enabled=true

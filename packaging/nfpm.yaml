@@ -1,0 +1,33 @@
+name: activity-monitor
+arch: amd64
+platform: linux
+version: 0.1.0
+section: utils
+priority: optional
+maintainer: nhatvy
+description: |
+  A small macOS-style activity monitor for Ubuntu.
+  Shows CPU, memory and disk usage plus per-application totals and a
+  system-tray quick view.
+vendor: nhatvy
+homepage: https://example.invalid/activity-monitor
+license: MIT
+depends:
+  - libgl1
+  - libx11-6
+  - libxcursor1
+  - libxrandr2
+  - libxinerama1
+  - libxi6
+  - libxxf86vm1
+
+contents:
+  - src: bin/activity-monitor
+    dst: /usr/bin/activity-monitor
+  - src: packaging/activity-monitor.desktop
+    dst: /usr/share/applications/activity-monitor.desktop
+  - src: packaging/activity-monitor.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/activity-monitor.svg
+
+recommends:
+  - gnome-shell-extension-appindicator

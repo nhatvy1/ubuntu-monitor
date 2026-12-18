@@ -1,0 +1,6 @@
+/bin/
+/dist/
+/tmp/
+build-errors.log
+*.test
+*.out
